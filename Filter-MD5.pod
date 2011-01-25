@@ -1,4 +1,4 @@
-=head5 MD5 Filter
+=head1 MD5 Filter
 
 Convert to MD5 sum.
 
