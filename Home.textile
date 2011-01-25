@@ -17,7 +17,7 @@ h2. Examples
 ** [[MD5|Filter MD5] - MD5
 
 * Useful related modules
-** [[Mojolicious::Lite with Validator::Custom]] - Mojolicious::Lite with Validator::Custom
+** [[Mojolicious::Lite]] - Web framework Mojolicious::Lite 
 
 h2. API Reference
 
