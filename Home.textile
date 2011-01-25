@@ -10,10 +10,10 @@ h2. Guide
 
 h2. Examples
 
-* [[Constraint|Constraint Examples]] - Constraint Examples
+* Constraint Examples
 ** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
 
-* Filter
+* Filter Examples
 ** [[MD5|Filter MD5] - MD5
 
 * Useful related modules
