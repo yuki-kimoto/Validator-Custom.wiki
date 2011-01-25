@@ -1,4 +1,4 @@
-=head1 Mojolicious::Lite with Validator::Custom
+=head1 Mojolicious::Lite
 
 =head2 with Mojolicious::Lite and AJAX
 
