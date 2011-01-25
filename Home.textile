@@ -11,7 +11,12 @@ h2. Guide
 h2. Examples
 
 * [[Constraint|Constraint Examples]] - Constraint Examples
+**[[Hiragana|Constraint Hiragana]] - Japanese hiragana
 
+* Filter
+**[[MD5|Filter MD5] - MD5
+
+*Useful related modules
 * [[Mojolicious::Lite with Validator::Custom]] - Mojolicious::Lite with Validator::Custom
 
 h2. API Reference
