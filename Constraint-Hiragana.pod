@@ -1,0 +1,3 @@
+=head1 Hiragana constraint
+
+    hiragana => sub { $_[0] =~ /^\p{InHiragana}+$/ },
