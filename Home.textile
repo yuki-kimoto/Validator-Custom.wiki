@@ -14,7 +14,7 @@ h2. Examples
 ** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
 
 * Filter Examples
-** [[MD5|Filter MD5]] - MD5
+** [[MD5|Filter MD5]] - Convert to MD5 sum
 
 * Useful related modules
 ** [[Mojolicious::Lite]] - Web framework Mojolicious::Lite 
