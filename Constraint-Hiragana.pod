@@ -1,3 +1,5 @@
+=encoding UTF-8
+
 =head1 Hiragana constraint
 
 Check if value is Japanese hiragana.
