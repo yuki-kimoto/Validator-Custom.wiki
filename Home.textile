@@ -12,7 +12,7 @@ h2. Examples
 
 * Constraint Examples
 ** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
-** [[Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki 
+** [[Validator::Custom::HTMLForm|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki 
 
 * Filter Examples
 ** [[MD5|Filter MD5]] - Convert to MD5 sum
