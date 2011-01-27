@@ -12,6 +12,7 @@ h2. Examples
 
 * Constraint Examples
 ** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
+** [[Email]] - Email check
 ** [[Validator::Custom::HTMLForm|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki 
 
 * Filter Examples
