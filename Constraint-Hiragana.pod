@@ -2,4 +2,13 @@
 
 Check if value is Japanese hiragana.
 
+    my $data = {name => 'たなかたろう'};
+    my $rule => [
+        name => [
+            'hiragana'
+        ]
+    ];
+
+Constraint
+
     hiragana => sub { $_[0] =~ /^\p{InHiragana}+$/ },
