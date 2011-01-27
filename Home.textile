@@ -1,4 +1,4 @@
-h1. Welcome to Validator::Custom wiki!
+h1. Validator::Custom Wiki
 
 h2. Validator::Custom
 
