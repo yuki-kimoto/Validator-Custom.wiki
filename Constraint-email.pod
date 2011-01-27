@@ -1,26 +1,4 @@
-    email => sub {
-        require Email::Valid;
-        return 0 unless $_[0];
-        return Email::Valid->address(-address => $_[0]) ? 1 : 0;
-    },
-
-    email_mx => sub {
-        require Email::Valid;
-        return 0 unless $_[0];
-        return Email::Valid->address(-address => $_[0], -mxcheck => 1) ? 1 : 0;
-    },
-
-    email_loose => sub {
-        require Email::Valid::Loose;
-        return 0 unless $_[0];
-        return Email::Valid::Loose->address($_[0]) ? 1 : 0;
-    },
-
-    email_loose_mx => sub {
-        require Email::Valid::Loose;
-        return 0 unless $_[0];
-        return Email::Valid::Loose->address(-address => $_[0], -mxcheck => 1) ? 1 : 0;
-    },
+=head1 Email check
 
 =head3 C<email>
 
@@ -33,7 +11,15 @@ Check with L<Email::Valid>.
         ]
     ];
 
-=head2 C<email_mx>
+Constraint
+
+    email => sub {
+        require Email::Valid;
+        return 0 unless $_[0];
+        return Email::Valid->address(-address => $_[0]) ? 1 : 0;
+    },
+
+=head3 C<email_mx>
 
 check with L<Email::Valid>, including  mx check.
 
@@ -44,7 +30,15 @@ check with L<Email::Valid>, including  mx check.
         ]
     ];
 
-=head2 C<email_loose>
+Constraint
+
+    email_mx => sub {
+        require Email::Valid;
+        return 0 unless $_[0];
+        return Email::Valid->address(-address => $_[0], -mxcheck => 1) ? 1 : 0;
+    },
+
+=head3 C<email_loose>
 
 check with L<Email::Valid::Loose>.
 
@@ -55,7 +49,15 @@ check with L<Email::Valid::Loose>.
         ]
     ];
 
-=head2 C<email_loose_mx>
+Constraint
+
+    email_loose => sub {
+        require Email::Valid::Loose;
+        return 0 unless $_[0];
+        return Email::Valid::Loose->address($_[0]) ? 1 : 0;
+    },
+
+=head3 C<email_loose_mx>
 
     my $data = {mail => 'a.@somehost.com'};
     my $rule => [
@@ -63,3 +65,19 @@ check with L<Email::Valid::Loose>.
             'email_loose'
         ]
     ];
+
+Constraint
+
+    email_loose_mx => sub {
+        require Email::Valid::Loose;
+        return 0 unless $_[0];
+        return Email::Valid::Loose->address(-address => $_[0], -mxcheck => 1) ? 1 : 0;
+    },
+
+
+
+
+
+
+
+
