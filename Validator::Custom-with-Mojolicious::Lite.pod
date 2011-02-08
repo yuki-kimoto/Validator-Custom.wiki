@@ -1,4 +1,4 @@
-=head1 Mojolicious::Lite
+=head1 Validator::Custom with Mojolicious::Lite
 
 Validation is needed in web application.
 The following ones is Mojolicious::Lite examples.
