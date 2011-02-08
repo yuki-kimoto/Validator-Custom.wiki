@@ -17,13 +17,13 @@ The following ones is Mojolicious::Lite examples.
       
       # Validatoin rule
       my $rule = [
-          'title' => [
+          'title' => {message => 'Input title' } => [
               'not_blank'
           ],
-          'author' => [
+          'author' => {message => 'Input author' } => [
               'not_blank'
           ],
-          'issue_date' => [
+          'issue_date' => {message => 'Input right date' } => [
               'trim',
               'blank || date_to_timepiece'
           ]
@@ -39,5 +39,7 @@ The following ones is Mojolicious::Lite examples.
       # Following ...
   }
  
+=head2 Validation for get request
+
 
 
