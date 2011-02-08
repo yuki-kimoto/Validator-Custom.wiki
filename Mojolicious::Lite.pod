@@ -3,4 +3,41 @@
 Validation is needed in web application.
 The following ones is Mojolicious::Lite examples.
 
+=head2 Validation for ajax post request
+
+  use Mojolicious::Lite;
+
+  use Validator::Custom;
+
+  post '/something/register' => sub {
+      my $self = shift;
+      
+      # Parameters
+      my $param = $self->req->body_params->to_hash;
+      
+      # Validatoin rule
+      my $rule = [
+          'title' => [
+              'not_blank'
+          ],
+          'author' => [
+              'not_blank'
+          ],
+          'issue_date' => [
+              'trim',
+              'blank || date_to_timepiece'
+          ]
+      ];
+      
+      # Validate
+      my $vresult = $vc->validate($param, $rule);
+      
+      # Return validation result
+      return $self->render_json($vresult->to_hash)
+        unless $vresult->is_ok;
+      
+      # Following ...
+  }
+ 
+
 
