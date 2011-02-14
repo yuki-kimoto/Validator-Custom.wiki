@@ -16,3 +16,18 @@ Check if value is Japanese hiragana.
 Constraint
 
     hiragana => sub { $_[0] =~ /^\p{InHiragana}+$/ },
+
+=head2 C<katakana>
+
+Check if value is Japanese katakana.
+
+    my $data = {name => 'タナカタロウ'};
+    my $rule => [
+        name => [
+            'katakana'
+        ]
+    ];
+
+Constraint
+
+    katakana => sub { $_[0] =~ /^\p{InKatakana}+$/ },
