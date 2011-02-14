@@ -11,10 +11,11 @@ h2. Guide
 h2. Examples
 
 * Constraint Examples
-** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
 ** [[Telephone|Constraint Telephone]] - Telephone number
 ** [[Email|Constraint Email]] - Email
-** [[Validator::Custom::HTMLForm(DEPRECATED!)|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki
+** [[Credit Card|Constraint Credit Card]] - Credit Card
+** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
+** [[Constraints of Validator::Custom::HTMLForm(DEPRECATED!)|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki
 
 * Filter Examples
 ** [[MD5|Filter MD5]] - Convert to MD5 sum
