@@ -1,18 +1,37 @@
 =head1 Constraint Telephone
 
-=head3 C<Telephone very loose>
+=head3 C<Telephone number very loose>
 
 Check Telephone number very loose.
 
     my $data = {tel => '123-456-789'};
     my $rule => [
-        tel => [
+        telephone_loose => [
             'tel_loose'
         ]
     ];
 
 Constraint
 
-    tel_loose => sub { $_[0] =~ /^[\d-]+$/ },
+    telephone_loose => sub { $_[0] =~ /^[\d-]+$/ },
 
 Telephone consist of "-" or number.
+
+=head3 C<Japanese telephone number>
+
+Check Telephone number by L<Number::Phone::JP>
+
+    my $data = {tel => '123-456-789'};
+    my $rule => [
+        tel => [
+            'telephone_japanese'
+        ]
+    ];
+
+Constraint
+
+    telephone_japanese => sub {
+        use Number::Phone::JP qw/mobile PHS/;
+        return 0 unless $_[0];
+        return Number::Phone::JP->new($_[0])->is_valid_number ? 1 : 0;
+    },
