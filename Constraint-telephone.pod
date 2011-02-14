@@ -1,0 +1,18 @@
+=head1 Constraint Telephone
+
+=head3 C<Telephone very loose>
+
+Check Telephone number very loose.
+
+    my $data = {tel => '123-456-789'};
+    my $rule => [
+        tel => [
+            'tel_loose'
+        ]
+    ];
+
+Constraint
+
+    tel_loose => sub { $_[0] =~ /^[\d-]+$/ },
+
+Telephone consist of "-" or number.
