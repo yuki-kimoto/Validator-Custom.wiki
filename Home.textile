@@ -16,7 +16,7 @@ h2. Examples
 ** [[Credit Card|Constraint Credit Card]] - Credit Card
 ** [[Zip Code|Constraint Zip Code]] - Zip Code
 ** [[Japanese|Constraint Japanese]] - Japanese
-** [[Constraints of Validator::Custom::HTMLForm(DEPRECATED!)|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy those constraints to this wiki not for users not to have problem.
+** [[Constraints of Validator::Custom::HTMLForm(DEPRECATED!)|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy those constraints to this wiki for users not to have problem.
 
 * Filter Examples
 ** [[MD5|Filter MD5]] - Convert to MD5 sum
