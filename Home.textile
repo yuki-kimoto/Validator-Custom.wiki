@@ -12,7 +12,7 @@ h2. Examples
 
 * Constraint Examples
 ** [[Hiragana|Constraint Hiragana]] - Japanese hiragana
-** [[Telephone]] - Telephone number
+** [[Telephone|Constraint Telephone]] - Telephone number
 ** [[Email|Constraint Email]] - Email
 ** [[Validator::Custom::HTMLForm(DEPRECATED!)|Constraint Validator::Custom::HTMLForm]] - Validator::Custom::HTMLForm is deprecated. so I copy constraints to this wiki
 
