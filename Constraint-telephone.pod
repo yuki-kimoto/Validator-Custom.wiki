@@ -6,8 +6,8 @@ Check Telephone number very loose.
 
     my $data = {tel => '123-456-789'};
     my $rule => [
-        telephone_loose => [
-            'tel_loose'
+        tel => [
+            'telephone_loose'
         ]
     ];
 
