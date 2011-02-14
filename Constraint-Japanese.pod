@@ -2,7 +2,7 @@
 
 =head1 Constraint Japanese
 
-=head2 C<hiragana>
+=head2 Hiragana
 
 Check if value is Japanese hiragana.
 
@@ -17,7 +17,7 @@ Constraint
 
     hiragana => sub { $_[0] =~ /^\p{InHiragana}+$/ },
 
-=head2 C<katakana>
+=head2 Katakana
 
 Check if value is Japanese katakana.
 
