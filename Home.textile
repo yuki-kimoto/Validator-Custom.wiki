@@ -8,7 +8,7 @@ h2. Guide
 
 * "Validator::Custom Guide":http://search.cpan.org/~kimoto/Validator-Custom/lib/Validator/Custom/Guide.pod - Validator::Custom colmplete guide.
 
-* "Javanese Guides":[[Validator::Custom::Guide::Ja]]
+* [[Javanese Guides|Validator::Custom::Guide::Ja]]
 
 h2. Examples
 
