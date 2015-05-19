@@ -276,37 +276,32 @@ check with L<Date::Calc>
 You can specify options
 
     # Convert DateTime object
-    my $rule => [
-        {datetime => [qw/year month day hour minute second/]} => [
-            {'datetime' => {'datetime_class' => 'DateTime', time_zone => 'Asia/Tokyo'}}
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day hour minute second/])->name('datetime')
+      ->check({'datetime' => {'datetime_class' => 'DateTime', time_zone => 'Asia/Tokyo'}});
     
-    $result->data->{date}; # DateTime object
+    my $vresult = $vc->validate($data, $rule);
+    $vresult->data->{date}; # DateTime object
 
 
     # Convert Time::Piece object
-    my $rule => [
-        {datetime => [qw/year month day hour minute second/]} => [
-            {'datetime' => {'datetime_class' => 'Time::Piece'}}
-        ]
-    ];
-    
-    $result->data->{date}; # Time::Piece object
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day hour minute second/])->name('datetime')
+      ->check({'datetime' => {'datetime_class' => 'Time::Piece'}});
+
+    my $vresult = $vc->validate($data, $rule);    
+    $vresult->data->{date}; # Time::Piece object
 
 =head2 C<datetime_strptime>
 
 check with L<DateTime::Format::Strptime>.
 
     my $data = {datetime => '2006-04-26T19:09:21+0900'};
+    my $rule = $vc->create_rule;
+    $rule->require('datetime')->check({'datetime_strptime' => '%Y-%m-%dT%T%z'});
 
-    my $rule => [
-        datetime => [
-            {'datetime_strptime' => '%Y-%m-%dT%T%z'}
-        ]
-    ];
-    
-    $result->data->{datetime}; # DateTime object
+    my $vresult = $vc->validate($data, $rule);    
+    $vresult->data->{datetime}; # DateTime object
 
 =head2 C<datetime_format>
 
@@ -314,9 +309,5 @@ check with DateTime::Format::***. for example, L<DateTime::Format::HTTP>,
 L<DateTime::Format::Mail>, L<DateTime::Format::MySQL> and etc.
 
     my $data = {datetime => '2004-04-26 19:09:21'};
-
-    my $rule = [
-        datetime => [
-            {datetime_format => 'MySQL'}
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('datetime')->check({datetime_format => 'MySQL'});
