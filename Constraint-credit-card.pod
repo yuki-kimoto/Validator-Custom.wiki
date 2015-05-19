@@ -5,11 +5,8 @@
 Check with L<Business::CreditCard>.
 
     my $data = {card_number => '378282246310005'};
-    my $rule => [
-        credit_card => [
-            'card_number'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('credit_card')->check('card_number');
 
 Constraint
 
