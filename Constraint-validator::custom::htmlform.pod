@@ -195,76 +195,60 @@
 Check with L<Email::Valid>.
 
     my $data = {mail => 'a@somehost.com'};
-    my $rule => [
-        mail => [
-            'email'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('mail')->check('email');
 
 =head2 C<email_mx>
 
 check with L<Email::Valid>, including  mx check.
 
     my $data = {mail => 'a@somehost.com'};
-    my $rule => [
-        mail => [
-            'email_mx'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('mail')->check('email_mx');
 
 =head2 C<email_loose>
 
 check with L<Email::Valid::Loose>.
 
     my $data = {mail => 'a.@somehost.com'};
-    my $rule => [
-        mail => [
-            'email_loose'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('mail')->check('email_loose');
 
 =head2 C<email_loose_mx>
 
     my $data = {mail => 'a.@somehost.com'};
-    my $rule => [
-        mail => [
-            'email_loose'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('mail')->check('email_loose');
 
 =head2 C<date>
 
 check with L<Date::Calc>
 
     my $data = {year => '2009', month => '12', day => '13'};
-    my $rule => [
-        {date => [qw/year month day/]} => [
-            'date'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day/])->name('date')->check('date');
     
-    $result->data->{date}; # 2009-12-13 00:00:00
+    my $vresult = $vc->validate($data, $rule);
+    $vresult->data->{date}; # 2009-12-13 00:00:00
 
 You can specify options
 
     # Convert DateTime object
-    my $rule => [
-        {date => [qw/year month day/]} => [
-            {'date' => {'datetime_class' => 'DateTime', time_zone => 'Asia/Tokyo'}}
-        ]
-    ];
-    
-    $result->data->{date}; # DateTime object
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day/])->name('date')
+      ->check({'date' => {'datetime_class' => 'DateTime', time_zone => 'Asia/Tokyo'}})
+   
+    my $vresult = $vc->validate($data, $rule); 
+    $vresult->data->{date}; # DateTime object
 
 
     # Convert Time::Piece object
-    my $rule => [
-        {date => [qw/year month day/]} => [
-            {'date' => {'datetime_class' => 'Time::Piece'}}
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day/])->name('date')
+      ->check({'date' => {'datetime_class' => 'Time::Piece'});
     
-    $result->data->{date}; # Time::Piece object
+    my $vresult = $vc->validate($data, $rule); 
+    $vresult->data->{date}; # Time::Piece object
 
 =head2 C<time>
 
