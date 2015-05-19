@@ -5,11 +5,8 @@
 Check Telephone number very loose.
 
     my $data = {tel => '123-456-789'};
-    my $rule => [
-        tel => [
-            'telephone_loose'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('tel')->check('telephone_loose');
 
 Constraint
 
