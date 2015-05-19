@@ -5,11 +5,8 @@
 Check if value is Japanese Zip Code.
 
     my $data = {zip_code => '166-0002'};
-    my $rule => [
-        zip_code => [
-            'zip_code_japanese'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('zip_code')->check('zip_code_japanese');
 
 Constraint
 
