@@ -19,11 +19,8 @@ Telephone consist of "-" or number.
 Check Telephone number by L<Number::Phone::JP>
 
     my $data = {tel => '123-456-789'};
-    my $rule => [
-        tel => [
-            'telephone_japanese'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('tel')->check('telephone_japanese');
 
 Constraint
 
