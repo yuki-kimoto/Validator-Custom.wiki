@@ -20,8 +20,9 @@ The following ones is Mojolicious::Lite examples.
       my $rule = $vc->create_rule;
       $rule->require('title')->check('not_blank')->message('Input title');
       $rule->require('author')->check('not_blank')->message('Input author');
-      $rule->require('issue_date')->filter('trim')->check_or('blank', 'date_to_timepiece')
-        ->message('Input right date');
+      $rule->require('issue_date')
+        ->filter('trim')
+        ->check_or('blank', 'date_to_timepiece')->message('Input right date');
       
       # Validate
       my $vresult = $vc->validate($param, $rule);
