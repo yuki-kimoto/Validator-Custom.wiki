@@ -29,7 +29,3 @@ h2. Examples
 h2. API Reference
 
 * "Validator::Custom API reference":http://search.cpan.org/~kimoto/Validator-Custom/ - Validator::Custom API reference
-
-h2. Translation
-
-* "Validator::Custom Guide Japanese":http://search.cpan.org/~kimoto/Validator-Custom/lib/Validator/Custom/Guide/Ja.pod - Validator::Custom::Guide Japanese translation
