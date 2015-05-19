@@ -255,11 +255,8 @@ You can specify options
 check with L<Date::Calc>
 
     my $data = {hour => '12', minute => '40', second => '13'};
-    my $rule => [
-        [qw/hour minute second/] => [
-            'time'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require([qw/hour minute second/])->check('time');
 
 =head2 C<datetime>
 
@@ -269,13 +266,12 @@ check with L<Date::Calc>
         year => '2009', month => '12',  day => '13'
         hour => '12',   minute => '40', second => '13'
     };
-    my $rule => [
-        {datetime => [qw/year month day hour minute second/]} => [
-            'datetime'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require([qw/year month day hour minute second/])->name('datetime')
+      ->check('datetime');
     
-    $result->data->{datetime}; # 2009-12-13 12:40:13
+    my $vresult = $vc->validate($data, $rule);
+    $vresult->data->{datetime}; # 2009-12-13 12:40:13
 
 You can specify options
 
