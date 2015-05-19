@@ -7,11 +7,8 @@
 Check if value is Japanese hiragana.
 
     my $data = {name => 'たなかたろう'};
-    my $rule => [
-        name => [
-            'hiragana'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('name')->check('hiragana');
 
 Constraint
 
@@ -22,11 +19,8 @@ Constraint
 Check if value is Japanese katakana.
 
     my $data = {name => 'タナカタロウ'};
-    my $rule => [
-        name => [
-            'katakana'
-        ]
-    ];
+    my $rule = $vc->create_rule;
+    $rule->require('name')->check('katakana');
 
 Constraint
 
