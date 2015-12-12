@@ -23,9 +23,3 @@ h2. Examples
 
 * Useful related modules
 ** [[Mojolicious::Lite|Validator::Custom with Mojolicious::Lite]] - Web framework Mojolicious::Lite 
-
-
-
-h2. API Reference
-
-* "Validator::Custom API reference":http://search.cpan.org/~kimoto/Validator-Custom/ - Validator::Custom API reference
