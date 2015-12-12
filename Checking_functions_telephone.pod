@@ -19,14 +19,13 @@ Check Telephone number very loose. Telephone number consist of "-" or number.
 
 Check Telephone number by L<Number::Phone::JP>
 
-    my $data = {tel => '123-456-789'};
-    my $rule = $vc->create_rule;
-    $rule->require('tel')->check('telephone_japanese');
+  use Number::Phone::JP qw/mobile PHS/;
+  $vc->add_check(telephone_japanese => sub {
+    my ($vc, $value) = @_
 
-Constraint
+    return 0 unless $value;
+    return Number::Phone::JP->new($_[0])->is_valid_number ? 1 : 0;
+  });
 
-    telephone_japanese => sub {
-        use Number::Phone::JP qw/mobile PHS/;
-        return 0 unless $_[0];
-        return Number::Phone::JP->new($_[0])->is_valid_number ? 1 : 0;
-    },
+  my $tel = '123-456-789';
+  my $is_valid = $vc->check($tel, 'telephone_japanese');
