@@ -1,13 +1,12 @@
-=head1 Constraint Zip Code
+=head1 Checking functions - Zip Code
 
 =head2 Japanese Zip Code
 
 Check if value is Japanese Zip Code.
 
-    my $data = {zip_code => '166-0002'};
-    my $rule = $vc->create_rule;
-    $rule->require('zip_code')->check('zip_code_japanese');
+  $vc->add_check(zip_code_japanese => sub {
+    $value =~ /^[0-9]{3}-?[0-9]{4}$/;
+  });
 
-Constraint
-
-    zip_code_japanese => sub { $_[0] =~ /^/d{3}-?/d{4}$/ },
+  my $zip_code = '166-0002';
+  my $is_valid = $vc->check($zip_code, 'zip_code_japanese');
