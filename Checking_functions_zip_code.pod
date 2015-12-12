@@ -5,6 +5,7 @@
 Check if value is Japanese Zip Code.
 
   $vc->add_check(zip_code_japanese => sub {
+    my ($vc, $value) = @_;
     $value =~ /^[0-9]{3}-?[0-9]{4}$/;
   });
 
