@@ -5,8 +5,8 @@ h2. Examples
 * Examples of checking function
 ** [[Telephone|Checking_functions_telephone]] - Telephone number
 ** [[Email|Checking_functions_email]] - Email
-** [[Credit Card|Checking_functions_credit Card]] - Credit Card
-** [[Zip Code|Checking_functions_zip Code]] - Zip Code
+** [[Credit Card|Checking_functions_credit_card]] - Credit Card
+** [[Zip Code|Checking_functions_zip_code]] - Zip Code
 ** [[Japanese|Checking_functions_japanese]] - Japanese
 
 * Examples of filtering functions
