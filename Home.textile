@@ -3,14 +3,14 @@ h1. Validator::Custom Wiki
 h2. Examples
 
 * Examples of checking function
-** [[Telephone|Checking functions - Telephone]] - Telephone number
-** [[Email|Checking functions - Email]] - Email
-** [[Credit Card|Checking functions - Credit Card]] - Credit Card
-** [[Zip Code|Checking functions - Zip Code]] - Zip Code
-** [[Japanese|Checking functions - Japanese]] - Japanese
+** [[Telephone|Checking_functions_telephone]] - Telephone number
+** [[Email|Checking_functions_email]] - Email
+** [[Credit Card|Checking_functions_credit Card]] - Credit Card
+** [[Zip Code|Checking_functions_zip Code]] - Zip Code
+** [[Japanese|Checking_functions_japanese]] - Japanese
 
 * Examples of filtering functions
-** [[MD5|Filtering functions - MD5]] - Convert to MD5 sum
+** [[MD5|Filtering_functions_md5]] - Convert to MD5 sum
 
 h2. Examples(Version 0.xx)
 
