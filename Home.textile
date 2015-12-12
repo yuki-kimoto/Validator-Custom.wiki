@@ -1,9 +1,5 @@
 h1. Validator::Custom Wiki
 
-h2. Validator::Custom
-
-* "Validator::Custom":http://search.cpan.org/~kimoto/Validator-Custom/lib/Validator/Custom.pm - Validator::Custom is useful and easy data validator.
-
 h2. Examples
 
 * Constraint Examples
