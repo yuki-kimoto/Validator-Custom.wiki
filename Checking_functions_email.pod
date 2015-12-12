@@ -1,0 +1,55 @@
+=head1 Email check
+
+=head3 C<email>
+
+Check with L<Email::Valid>.
+
+  use Email::Valid;
+  $vc->add_check(email => sub {
+    my ($vc, $value) = @_;
+    return 0 unless $value;
+    return Email::Valid->address(-address => $value) ? 1 : 0;
+  });
+
+  my $mail = 'a@somehost.com';
+  my $is_valid = $vc->check($mail, 'email');
+
+=head3 C<email_mx>
+
+check with L<Email::Valid>, including  mx check.
+
+  use Email::Valid;
+  $vc->add_check(email_mx => sub {
+    my ($vc, $value) = @_;
+    return 0 unless $value;
+    return Email::Valid->address(-address => $value, -mxcheck => 1) ? 1 : 0;
+  });
+
+  my $mail = 'a@somehost.com';
+  my $is_valid = $vc->check($mail, 'email_mx');
+
+=head3 C<email_loose>
+
+check with L<Email::Valid::Loose>.
+
+  use Email::Valid::Loose;
+  $vc->add_check(email_loose => sub {
+    my ($vc, $value) = @_;
+    return 0 unless $value;
+    return Email::Valid::Loose->address($value) ? 1 : 0;
+  });
+
+  my $mail = 'a.@somehost.com';
+  my $is_valid = $vc->check($mail, 'email_loose');
+
+=head3 C<email_loose_mx>
+
+  use Email::Valid::Loose;
+  $vc->add_check(email_loose_mx => sub {
+    my ($vc, $value) = @_;
+    return 0 unless $value;
+    return Email::Valid::Loose->address(-address => $value, -mxcheck => 1) ? 1 : 0;
+  })
+
+  my $mail = 'a.@somehost.com';
+  my $is_valid = $vc->check($mail, 'email_loose');
