@@ -9,9 +9,6 @@ h2. Examples
 ** [[Zip Code|Checking_functions_zip_code]] - Zip Code
 ** [[Japanese|Checking_functions_japanese]] - Japanese
 
-* Examples of filtering functions
-** [[MD5|Filtering_functions_md5]] - Convert to MD5 sum
-
 h2. Examples(Version 0.xx)
 
 * Constraint Examples
