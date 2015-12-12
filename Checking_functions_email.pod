@@ -1,4 +1,4 @@
-=head1 Email check
+=head1 Checking functions - Email
 
 =head3 C<email>
 
