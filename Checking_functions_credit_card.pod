@@ -4,9 +4,10 @@
 
 Check with L<Business::CreditCard>.
 
+  use Business::CreditCard;
   $vc->add_check(credit_card => sub {
     my ($vc, $value) = @_;
-    require Business::CreditCard;
+
     return 0 unless $value;
     return Business::CreditCard::validate($value) ? 1 : 0;
   });
