@@ -1,4 +1,4 @@
-=head1 Constraint Credit Card
+=head1 Checking functions - Credit Card
 
 =head3 C<credit_card>
 
